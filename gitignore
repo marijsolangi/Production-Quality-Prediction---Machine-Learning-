@@ -1,0 +1,47 @@
+# Data files (too large for GitHub)
+data/raw/
+data/processed/
+*.csv
+*.csv.gz
+*.zip
+*.h5
+*.parquet
+
+# Models (can be large)
+models/*.pkl
+models/*.joblib
+models/*.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# SHAP cache
+shap_values/
